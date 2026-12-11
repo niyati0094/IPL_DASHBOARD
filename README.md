@@ -190,3 +190,6 @@ src/
 - Responsive navigation behavior
 - Descriptive image alternative text
 - Text-based player, team, match, record, and navigation interactions
+
+- ## GITHUB Link - https://github.com/niyati0094/IPL_DASHBOARD
+- ## AUTHOR - Niyati Kharbanda
